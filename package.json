@@ -1,0 +1,28 @@
+{
+  "name": "api-controle-de-tarefas",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon --watch './src/**' --exec ts-node main.ts"
+  },
+  "description": "Uma API RESTful para controle de tarefas, construída com Node.js, Express e TypeScript.",
+  "author": "Ithalo dev",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.4",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.7",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "tsc": "^2.0.4",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.4.0",
+    "express": "^4.21.2",
+    "prisma": "^6.4.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
