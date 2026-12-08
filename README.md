@@ -23,7 +23,7 @@ Este projeto foi criado para aprimorar minhas habilidades em **desenvolvimento b
 
 1️⃣ **Clone o repositório**:  
 ```sh
-git clone https://github.com/seu-usuario/api-to-do-list.git
+git clone https://github.com/ithaloDev/api-to-do-list.git
 cd api-to-do-list
 ```
 
